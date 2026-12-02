@@ -1,21 +1,29 @@
 {
-  "name": "general-macro",
-  "version": "1.0.0",
-  "description": "",
-  "main": "main.js",
-  "scripts": {
-    "start": "electron .",
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "private": true,
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "devDependencies": {
-    "electron": "^45.1.0"
-  },
-  "dependencies": {
-    "robotjs": "^0.9.1"
-  }
+    "name": "general-macro",
+    "version": "1.0.0",
+    "description": "",
+    "main": "./out/main/index.js",
+    "scripts": {
+        "dev": "electron-vite dev --watch",
+        "build": "electron-vite build",
+        "preview": "electron-vite preview",
+        "start": "electron-vite preview"
+    },
+    "private": true,
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module",
+    "devDependencies": {
+        "@vitejs/plugin-react": "^6.3.0",
+        "electron": "^45.1.0",
+        "electron-vite": "^6.0.0",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1",
+        "vite": "^8.3.8"
+    },
+    "dependencies": {
+        "@radix-ui/react-dropdown-menu": "^2.2.1",
+        "robotjs": "^0.9.1"
+    }
 }

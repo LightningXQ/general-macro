@@ -1,0 +1,34 @@
+.smpl-container {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    font-size: 15px;
+    color: #444;
+
+    /* 하위 자식 선택자 중첩 */
+    .click-config,
+    .stop-config {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    select {
+        /*padding: 6px 12px;*/
+        border-radius: 8px;
+        border: 1px solid #ccd4e0;
+        background: #fff;
+        font-size: 15px;
+        cursor: pointer;
+        color: #111;
+        font-weight: 500;
+
+        &:hover {
+            border-color: #a0aec0;
+        }
+    }
+}

@@ -1,0 +1,139 @@
+.dropdown-window-container {
+    width: 100vw;
+    height: 100vh;
+    box-sizing: border-box;
+    background: transparent;
+    overflow: hidden;
+    display: flex;
+}
+
+.dropdown-window-panel {
+    flex: 1;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1.5px solid #e2e8f0;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.18), 0 8px 10px -6px rgba(0, 0, 0, 0.12);
+    padding: 6px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    user-select: none;
+}
+
+.dropdown-window-options {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.dropdown-window-item {
+    display: flex;
+    align-items: center;
+    padding: 8px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    outline: none;
+    transition: background 0.12s ease;
+    gap: 8px;
+}
+
+.dropdown-window-item:hover {
+    background: #f1f5f9;
+}
+
+.dropdown-window-item.selected {
+    background: #f1f5f9;
+}
+
+.dropdown-window-check {
+    width: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #0066cc;
+    flex-shrink: 0;
+    text-align: center;
+}
+
+.dropdown-window-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.dropdown-window-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #1e293b;
+}
+
+.dropdown-window-sublabel {
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+.dropdown-window-separator {
+    height: 1px;
+    background: #f1f5f9;
+    margin: 6px 0;
+}
+
+.dropdown-window-footer {
+    padding: 4px 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.dropdown-window-footer-title {
+    font-size: 11px;
+    color: #94a3b8;
+    font-weight: 500;
+}
+
+.dropdown-window-keys {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.dropdown-key-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 28px;
+    height: 26px;
+    padding: 0 8px;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+    background: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    color: #1e293b;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+.dropdown-key-add-btn {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
+    font-size: 12px;
+    font-weight: 500;
+    color: #334155;
+    cursor: pointer;
+    transition: all 0.12s ease;
+}
+
+.dropdown-key-add-btn:hover {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+}
+
+.dropdown-key-add-btn span {
+    font-size: 14px;
+    line-height: 1;
+}

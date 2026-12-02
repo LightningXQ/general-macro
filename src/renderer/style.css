@@ -1,0 +1,184 @@
+* {
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    user-select: none;
+    /*border: 1px solid #ccc;*/
+    /*overflow: hidden;*/
+}
+
+/* Radix UI Popper (DropdownMenu, Select 등) 래퍼가 overflow: hidden에 의해 잘리지 않도록 */
+[data-radix-popper-content-wrapper] {
+    overflow: visible !important;
+}
+
+body {}
+
+.app-container {
+    width: 100vw;
+    height: 100vh;
+    background-color: #f0f3f9;
+    /*border: 1px solid #D9D9D9;*/
+    /*border-radius: 8px;*/
+
+    display: flex;
+    flex-direction: column;
+}
+
+.title-bar {
+    height: 32px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    -webkit-app-region: drag;
+    user-select: none;
+}
+
+.title-left {
+    display: flex;
+    align-items: center;
+    padding-left: 12px;
+    gap: 6px;
+}
+
+.title-logo {
+    width: 12px;
+    height: 12px;
+    object-fit: contain;
+}
+
+.title-text {
+    font-size: 12px;
+    color: #1d1d1f;
+}
+
+.window-controls {
+    display: flex;
+}
+
+.control-btn {
+    width: 46px;
+    height: 32px;
+    background: transparent;
+    border: none;
+    font-size: 16px;
+    color: #1d1d1f;
+    cursor: pointer;
+    -webkit-app-region: no-drag;
+}
+
+.control-btn:hover {
+    background-color: #e5e5e5;
+}
+
+.control-btn.close:hover {
+    background-color: #e81123;
+    color: white;
+}
+
+/* 컨텐츠 영역 */
+.content-container {
+    flex: 1 0 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0 12px;
+}
+
+/* 상단 탭 및 컨트롤바 */
+.header-bar {
+    flex: 1;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.tabs {
+    background: #D9D9D9;
+    border-radius: 8px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.tab {
+    /*flex: 1 1 0; !* 👈 모든 탭이 1:1:1 동일한 비율로 너비를 가짐 *!*/
+    text-align: center; /* 👈 텍스트를 버튼 중앙에 배치 */
+    transition: all 0.2s ease;
+
+    padding: 0 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    color: #555;
+}
+
+.tab.active {
+    background: #0066cc;
+    color: white;
+}
+
+/* 중앙 설정 옵션 줄 */
+.config-row {
+    flex: 6.3 0 0;
+    min-height: 0;
+}
+
+.button-row {
+    flex: 1.7 0 0;
+
+    display: flex;
+}
+
+/* 하단 대형 버튼 */
+.action-btn {
+    flex: 1;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    margin-bottom: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.action-btn:active {
+    transform: scale(0.985);
+}
+
+.btn-start {
+    background-color: #0066cc;
+    color: white;
+    /*box-shadow: 0 4px 12px rgba(0, 102, 204, 0.25);*/
+}
+
+.btn-start:hover {
+    background-color: #0052a3;
+    box-shadow: 0 6px 16px rgba(0, 102, 204, 0.1);
+}
+
+.btn-stop {
+    background-color: #dc2626;
+    color: white;
+    /*box-shadow: 0 4px 12px rgba(220, 38, 38, 0.25);*/
+}
+
+.btn-stop:hover {
+    background-color: #b91c1c;
+    box-shadow: 0 6px 16px rgba(220, 38, 38, 0.1);
+}
